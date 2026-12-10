@@ -100,9 +100,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Opensea Agentic Access](https://apis.io/agentic-access/opensea/opensea-agentic-access/)
+- [OpenSea Agentic Access](https://apis.io/agentic-access/opensea/opensea-agentic-access/)
 
-#### JSON Schema (220)
+#### JSON Schema (280)
 
 The data models the API reads and writes.
 
@@ -131,13 +131,14 @@ The data models the API reads and writes.
 - [ChainIdentifier](https://apis.io/schemas/opensea/ChainIdentifier/)
 - [ChainListResponse](https://apis.io/schemas/opensea/ChainListResponse/)
 - [ChainResponse](https://apis.io/schemas/opensea/ChainResponse/)
-- …and 195 more published on APIs.io
+- …and 255 more published on APIs.io
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Opensea Context](https://apis.io/jsonld/opensea/opensea/)
+- [Opensea Context](https://apis.io/jsonld/opensea/opensea-context/)
 
 #### Examples (83)
 
@@ -191,63 +192,89 @@ Postman and Open Collection request collections.
 - [OpenSea Account Endpoints Tool Endpoints [Beta] API](https://apis.io/collections/opensea/open-opensea-tool-endpoints-beta-api/)
 - [OpenSea Account Endpoints Transaction Endpoints API](https://apis.io/collections/opensea/open-opensea-transaction-endpoints-api/)
 
-#### Governance rules (1)
+#### Overlays (16)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OpenSea Account Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-account-endpoints-api-phrasing-overlay/)
+- [OpenSea Analytics Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-analytics-endpoints-api-phrasing-overlay/)
+- [OpenSea Auth Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-auth-endpoints-api-phrasing-overlay/)
+- [OpenSea Chain Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-chain-endpoints-api-phrasing-overlay/)
+- [OpenSea Collection Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-collection-endpoints-api-phrasing-overlay/)
+- [OpenSea Contract Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-contract-endpoints-api-phrasing-overlay/)
+- [OpenSea Drops Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-drops-endpoints-api-phrasing-overlay/)
+- [OpenSea Listing Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-listing-endpoints-api-phrasing-overlay/)
+- [OpenSea Nft Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-nft-endpoints-api-phrasing-overlay/)
+- [OpenSea Offer Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-offer-endpoints-api-phrasing-overlay/)
+- [OpenSea Order Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-order-endpoints-api-phrasing-overlay/)
+- [OpenSea Search Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-search-endpoints-api-phrasing-overlay/)
+- [OpenSea Swap Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-swap-endpoints-api-phrasing-overlay/)
+- [OpenSea Token Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-token-endpoints-api-phrasing-overlay/)
+- [OpenSea Tool Endpoints Beta Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-tool-endpoints-beta-api-phrasing-overlay/)
+- [OpenSea Transaction Endpoints Api Phrasing Overlay](https://apis.io/overlays/opensea/opensea-transaction-endpoints-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [OpenSea — jsonschema rules](https://apis.io/rules/opensea/opensea-jsonschema-spectral-rules/)
+- [OpenSea API Rules](https://apis.io/rules/opensea/opensea-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Opensea Authentication](https://apis.io/security/opensea/opensea-authentication/)
-- [Opensea Domain Security](https://apis.io/security/opensea/opensea-domain-security/)
-- [Opensea Vulnerability Disclosure](https://apis.io/security/opensea/opensea-vulnerability-disclosure/)
+- [OpenSea Authentication](https://apis.io/security/opensea/opensea-authentication/)
+- [OpenSea Domain Security](https://apis.io/security/opensea/opensea-domain-security/)
+- [OpenSea Vulnerability Disclosure](https://apis.io/security/opensea/opensea-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Opensea Plans](https://apis.io/plans/opensea/opensea-plans/)
+- [OpenSea Plans](https://apis.io/plans/opensea/opensea-plans/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Opensea Rate Limits](https://apis.io/rate-limits/opensea/opensea-rate-limits/)
+- [OpenSea Rate Limits](https://apis.io/rate-limits/opensea/opensea-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Opensea Finops](https://apis.io/finops/opensea/opensea-finops/)
+- [OpenSea Finops](https://apis.io/finops/opensea/opensea-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.opensea.io/)
+- [Getting started](https://docs.opensea.io/docs/part-1-setup)
+- [API reference](https://docs.opensea.io/changelog/new-api-endpoints.md)
 - [Support](https://support.opensea.io)
 - [Blog](https://opensea.io/blog)
+- [Security](https://bugcrowd.com/opensea)
 - [Terms of service](https://opensea.io/tos)
 - [Privacy policy](https://opensea.io/privacy)
+- [GitHub](https://github.com/ProjectOpenSea)
 - [Status](https://status.opensea.io)
 
 ## API Evangelist rating
 
-**Kin Score 38.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 44.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 55.1 |
+| Contract quality | 62.4 |
 | Contract governance | 9.8 |
-| Operational transparency | 23.7 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 26.3 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 44.0 |
+| Access clarity | 36.2 |
 
-**Agent readiness 33.9** — agent-ready
+**Agent readiness 37.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -270,6 +297,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.3** — Securities & Market Data
 
