@@ -254,6 +254,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.opensea.io/docs/part-1-setup)
 - [API reference](https://docs.opensea.io/changelog/new-api-endpoints.md)
 - [Support](https://support.opensea.io)
+- [Changelog](https://docs.opensea.io/changelog)
 - [Blog](https://opensea.io/blog)
 - [Security](https://bugcrowd.com/opensea)
 - [Terms of service](https://opensea.io/tos)
